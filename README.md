@@ -27,5 +27,5 @@ the bottom of the page.
 
 ## Credits
 
-Based on TᗩᗰᗩGO's Alliance Mobilization spreadsheet. Points data from the
-[original data sheet](https://docs.google.com/spreadsheets/d/1gWxfVCFR_iaYeUYY9mXurvXIFwqKXPG3qeuJFaSvjRk/edit?usp=sharing).
+Based on TᗩᗰᗩGO's Alliance Mobilization spreadsheet (now retired), which is also
+where the points data came from.
